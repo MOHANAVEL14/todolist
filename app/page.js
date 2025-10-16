@@ -13,7 +13,7 @@ export default function Home() {
       </h3>
       <br/>
       <h3>
-        Beyond code, I’m deeply curious about general knowledge, current affairs, and civic engagement, especially as they relate to competitive exams. I’m currently focused on mastering advanced programming concepts, improving my English communication, and preparing for software development contests.
+        Beyond code, I am deeply curious about general knowledge, current affairs, and civic engagement, especially as they relate to competitive exams. I’m currently focused on mastering advanced programming concepts, improving my English communication, and preparing for software development contests.
       </h3>
       <div id="h">
 
